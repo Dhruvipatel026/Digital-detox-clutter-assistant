@@ -1,0 +1,4 @@
+matplotlib>=3.0
+seaborn>=0.11
+plyer>=2.0
+psutil>=5.8
